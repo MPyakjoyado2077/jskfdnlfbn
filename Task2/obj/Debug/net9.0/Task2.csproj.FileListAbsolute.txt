@@ -1,0 +1,4 @@
+C:\Users\user\Desktop\Новая папка (5)\Task2\obj\Debug\net9.0\Task2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\Новая папка (5)\Task2\obj\Debug\net9.0\Task2.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\Новая папка (5)\Task2\obj\Debug\net9.0\Task2.AssemblyInfo.cs
+C:\Users\user\Desktop\Новая папка (5)\Task2\obj\Debug\net9.0\Task2.csproj.CoreCompileInputs.cache
